@@ -25,8 +25,7 @@ public class UserController {
     public ResponseEntity<?> login(@RequestBody UserDTO userdto) {
 
         if(userdto.getUsername().equals("admin") && userdto.getPassword().equals("admin#543")){
-//            role is admin
-//            login is successful
+
             User adminuser = new User();
             adminuser.setRole("admin");
             adminuser.setFirstname("Admin");
@@ -46,8 +45,4 @@ public class UserController {
     }
 
 
-//    @DeleteMapping("/deleteuser")
-//    public String deleteUser(@RequestParam int userid) {
-//        return service.deleteUser(userid);
-//    }
 }
