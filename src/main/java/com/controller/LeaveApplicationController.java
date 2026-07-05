@@ -14,14 +14,6 @@ public class LeaveApplicationController {
     @Autowired
     LeaveApplicationService service;
 
-//    {
-//        "firstname":"meena",
-//            "lastname":"patil",
-//            "fromdate":"2026-06-27",
-//            "todate":"2026-06-29",
-//            "reason":"Health issue",
-//            "employee":{"empid":3}
-//    }
     @PostMapping("/applyforleave")
     public String applyforleave(@RequestBody LeaveApplication l) {
        return service.applyforleave(l);
